@@ -1,4 +1,9 @@
-# lodash v4.17.23
+# @kineviz/lodash v4.18.1
+
+Based on [Lodash 4.18.1](https://github.com/lodash/lodash/releases/tag/4.18.1),
+with the [#5365](https://github.com/lodash/lodash/issues/5365) fix retained:
+ordinary objects with a numeric `length` property are treated as objects by
+`isArrayLike` and collection methods, including `size` and `find`.
 
 The [Lodash](https://lodash.com/) library exported as [Node.js](https://nodejs.org/) modules.
 
@@ -7,28 +12,28 @@ The [Lodash](https://lodash.com/) library exported as [Node.js](https://nodejs.o
 Using npm:
 ```shell
 $ npm i -g npm
-$ npm i --save lodash
+$ npm i --save @kineviz/lodash
 ```
 
 In Node.js:
 ```js
 // Load the full build.
-var _ = require('lodash');
+var _ = require('@kineviz/lodash');
 // Load the core build.
-var _ = require('lodash/core');
+var _ = require('@kineviz/lodash/core');
 // Load the FP build for immutable auto-curried iteratee-first data-last methods.
-var fp = require('lodash/fp');
+var fp = require('@kineviz/lodash/fp');
 
 // Load method categories.
-var array = require('lodash/array');
-var object = require('lodash/fp/object');
+var array = require('@kineviz/lodash/array');
+var object = require('@kineviz/lodash/fp/object');
 
 // Cherry-pick methods for smaller browserify/rollup/webpack bundles.
-var at = require('lodash/at');
-var curryN = require('lodash/fp/curryN');
+var at = require('@kineviz/lodash/at');
+var curryN = require('@kineviz/lodash/fp/curryN');
 ```
 
-See the [package source](https://github.com/lodash/lodash/tree/4.17.23-npm) for more details.
+See the [package source](https://github.com/lodash/lodash/tree/4.18.1-npm) for more details.
 
 **Note:**<br>
 Install [n_](https://www.npmjs.com/package/n_) for Lodash use in the Node.js < 6 REPL.

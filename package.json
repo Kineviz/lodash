@@ -1,7 +1,8 @@
 {
   "name": "@kineviz/lodash",
-  "version": "4.17.23",
+  "version": "4.18.1",
   "description": "Lodash modular utilities.",
+  "keywords": "modules, stdlib, util",
   "homepage": "https://github.com/kineviz/lodash",
   "private": false,
   "repository": {
@@ -17,14 +18,18 @@
     "Mathias Bynens <mathias@qiwi.be>",
     "Sean Li<lxx8585@qq.com>"
   ],
-  "scripts": { 
-    "test": "echo \"See https://travis-ci.org/lodash-archive/lodash-cli for testing details.\"",
+  "scripts": {
+    "test": "node --test test/*.test.js",
     "release": "npm publish --access=public --scope=@kineviz --registry=https://registry.npmjs.org",
     "build": "npm run lodash && npm run core",
-    "lodash": "npx terser lodash.js -c -m -o lodash.min.js ",
-    "core":"npx terser core.js -c -m -o core.min.js"
-   },
-   "publishConfig": {
+    "lodash": "terser lodash.js -c -m -o lodash.min.js --comments /@license/",
+    "core": "terser core.js -c -m -o core.min.js --comments /@license/"
+  },
+  "publishConfig": {
+    "access": "public",
     "registry": "https://registry.npmjs.org"
+  },
+  "devDependencies": {
+    "terser": "5.51.2"
   }
 }
